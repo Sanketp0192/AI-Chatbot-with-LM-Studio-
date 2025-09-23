@@ -1,0 +1,17 @@
+# 🤖 AI Chatbot Project
+
+## 📌 Overview
+This project is a local AI-powered chatbot built using Python.  
+It allows users to interact with a conversational AI model in a simple and efficient way.  
+The chatbot runs locally, ensuring privacy and full control over your data.
+
+## ✨ Features
+- 🧠 AI-driven chatbot responses
+- ⚡ Fast and lightweight
+- 🔒 Local execution for better privacy
+- 🎨 Easy to customize and extend
+
+## 🛠️ Tech Stack
+- **Python 3.10+**
+- **Virtual Environment (.venv)**
+- Libraries: `aiohttp`, `asyncio`, `aiohappyeyeballs` (and others)
