@@ -19,3 +19,11 @@ The chatbot runs locally, ensuring privacy and full control over your data.
 - **Python 3.10+**
 - **Virtual Environment (.venv)**
 - Libraries: `aiohttp`, `asyncio`, `aiohappyeyeballs` (and others)
+
+## 📸 Screenshots
+
+### Chatbot Interface
+![Chatbot 1](AI_Chatbot_Screenshot/AI_Chatbot_1.png)
+
+### Example Conversation
+![Chatbot 2](AI_Chatbot_Screenshot/AI_Chatbot_2.png)
