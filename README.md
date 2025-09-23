@@ -1,3 +1,7 @@
+> **NOTICE:** This project is proprietary. The source code is published for
+> demonstration and recruitment purposes only. Reuse, distribution, or
+> modification is prohibited without written permission from Sanket S Patwalkar.
+
 # 🤖 AI Chatbot Project
 
 ## 📌 Overview
