@@ -27,3 +27,10 @@ The chatbot runs locally, ensuring privacy and full control over your data.
 
 ### Example Conversation
 ![Chatbot 2](AI_Chatbot_Screenshot/AI_Chatbot_2.png)
+
+## For Further Information View the below PDF
+
+You can find detailed documentation and explanation in the PDF included in this repository:
+
+[📄 View Project Documentation](./AI_Chatbot_with_LM_Studio.pdf)
+
